@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&amp;display=swap');
+
+*{
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Oswald", sans-serif;
+}
+
+.news {
+    width: 1170px;
+    height: 570px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-areas:
+        "i1 i2 i3"
+        "i1 i4 i4"
+    ;
+    grid-template-columns: 3fr 1fr 1fr;
+    gap: 15px;
+}
+
+.news__item{
+    color: white;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.item-1{
+    grid-area: i1;
+    background-image: url(Image-1.png);
+}
+
+.item-2{
+     grid-area: i2;
+     background-image: url(Image-2.png);
+}
+
+.item-3{
+     grid-area: i3;
+     background-image: url(Image-3.png);
+}
+
+.item-4{
+     grid-area: i4;
+     background-image: url(Image-4.png);
+}
+
+h1{
+   font-size: 36px; 
+   font-weight: 500;
+   line-height: 53px;
+   text-transform: capitalize;
+}
+
+h2{
+    font-size: 24px; 
+    font-weight: 500;
+    line-height: 36px;
+    text-transform: capitalize;
+}
+
+h3{
+    font-size: 14px; 
+    font-weight: 500;
+    line-height: 21px;
+    text-transform: capitalize;
+}
+
+.pre-header{
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.tag{
+    padding: 7px 10px;
+    color: white;
+    width: max-content;
+    font-size: 10px;
+}
